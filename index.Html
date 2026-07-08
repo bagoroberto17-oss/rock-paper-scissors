@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>✊ سنگ کاغذ قیچی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- اتصال به تلگرام -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    
+    <div id="app">
+        <div class="header">
+            <h1>✊ سنگ کاغذ قیچی</h1>
+            <div class="user-info" id="userInfo">
+                <span id="userName">کاربر</span>
+                <span id="userScore">🏆 0</span>
+            </div>
+        </div>
+
+        <div class="score-board">
+            <div class="score-box">
+                <span>تو</span>
+                <span id="playerScore">0</span>
+            </div>
+            <div class="score-box vs">⚔️</div>
+            <div class="score-box">
+                <span>ربات</span>
+                <span id="botScore">0</span>
+            </div>
+        </div>
+
+        <div class="result-area" id="resultArea">
+            <div class="choice-display" id="playerChoiceDisplay">🤖</div>
+            <div class="result-text" id="resultText">یک گزینه رو انتخاب کن!</div>
+            <div class="choice-display" id="botChoiceDisplay">🤖</div>
+        </div>
+
+        <div class="choices">
+            <button class="choice-btn" data-choice="rock">
+                <span class="emoji">✊</span>
+                <span>سنگ</span>
+            </button>
+            <button class="choice-btn" data-choice="paper">
+                <span class="emoji">✋</span>
+                <span>کاغذ</span>
+            </button>
+            <button class="choice-btn" data-choice="scissors">
+                <span class="emoji">✌️</span>
+                <span>قیچی</span>
+            </button>
+        </div>
+
+        <button class="reset-btn" id="resetBtn">🔄 بازی جدید</button>
+        
+        <div class="footer">
+            <span>نسخه ۱.۰ | ساخته شده با ❤️</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
